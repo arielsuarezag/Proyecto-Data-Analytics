@@ -58,3 +58,4 @@ El propósito de RetailPro es transformar los datos comerciales en información 
 Proyecto disponible públicamente en GitHub:
 
 https://github.com/arielsuarezag/Proyecto-Data-Analytics
+
